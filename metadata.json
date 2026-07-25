@@ -1,0 +1,6 @@
+{
+  "name": "Canton Building & Construction",
+  "description": "Premier construction, engineering, project gallery, interactive quote calculator, company timeline, and industry blog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
